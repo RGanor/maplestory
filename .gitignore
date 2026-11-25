@@ -1,0 +1,17 @@
+# Live browser session: cookies, login data, history (never commit)
+.browser_profile/
+storage_state.json
+
+# Local config: may hold a Discord webhook URL and proxy credentials
+config.json
+
+# Scratch notes
+delegate_task.txt
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log

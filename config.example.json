@@ -1,0 +1,18 @@
+{
+  "data_source": "both",
+  "fee_rate": 0.03,
+  "min_net_profit": 1000,
+  "min_net_margin_pct": 2.5,
+  "min_sales24h": 15,
+  "max_listing_age_minutes": 60,
+  "include_retroactive": true,
+  "max_retroactive_age_hours": 24,
+  "fresh_threshold_minutes": 60,
+  "max_buy_price": 0,
+  "refresh_interval_sec": 30,
+  "enable_sound": true,
+  "enable_macos_notifications": true,
+  "discord_webhook_url": "",
+  "use_playwright": true,
+  "proxies": []
+}
